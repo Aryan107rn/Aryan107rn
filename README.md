@@ -6,8 +6,6 @@
 
 I build practical web applications and backend services, with a focus on **Node.js, TypeScript, APIs, and databases**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aryan107rn-181717?style=flat&logo=github)](https://github.com/Aryan107rn)
-
 </div>
 
 ---
